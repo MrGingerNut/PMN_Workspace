@@ -88,7 +88,6 @@ def serve_web():
         cnn.send( ERR500 )
     cnn.close()
 # end def
-                            
 
 def get_file_from_request(request):
     if not request.startswith('GET /'):
