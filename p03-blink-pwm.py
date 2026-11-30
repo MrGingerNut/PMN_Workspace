@@ -12,8 +12,8 @@ from machine import Pin        # Board IO Pin
 from machine import Timer      # Hardware timer
 from machine import PWM # pwm magic 
 
-pwm_percent = 100
-pwm_value = int(65536 - 65536 * pwm_percent / 100)
+pwm_percent = 0
+pwm_value = int(65535 - 65535 * pwm_percent / 100)
 
 led = Pin(4, Pin.OUT)          # Setup pin 4 (rgB LED) as output
                                
